@@ -22,6 +22,11 @@ Feeles（あたらしいHackforPlay）で動くRPGキットの詳しい説明を
   - [マップ移動](https://github.com/hackforplay/wiki-RPG/wiki/マップ移動)
 
 
+## Feeles API
+
+- YouTube, Vimeo, SoundCloud or HTML5 video/audio の埋め込み
+  - [feeles.openMedia()](https://github.com/Feeles/RPG/wiki/openMedia)
+
 ## アセット
 
 - モンスター
