@@ -5,7 +5,7 @@ YouTube, Vimeo, SoundCloud または HTML5 videoタグ/audioタグ の埋め込�
 ![](https://pbs.twimg.com/media/C3tYfbQVUAAB328.jpg:large)
 
 ## Code
-```
+```javascript
 feeles.openMedia({
   url: 'https://www.youtube.com/watch?v=NVy1cLOmvXw',
   playing: false,   // auto play / 自動再生させたいなら true にする
