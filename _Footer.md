@@ -1,2 +1,3 @@
 [しつもんする](https://github.com/Feeles/RPG/issues/new)
-[このページをなおす](_edit)
+
+このページがまちがっているときは、右上の **Edit** ボタンで直すことができます
