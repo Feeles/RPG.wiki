@@ -26,6 +26,7 @@ Feeles（あたらしいHackforPlay）で動くRPGキットの詳しい説明を
 
 - YouTube, Vimeo, SoundCloud or HTML5 video/audio の埋め込み
   - [feeles.openMedia()](https://github.com/Feeles/RPG/wiki/openMedia)
+  - [[SoundCloudの曲を再生する]]
 
 ## アセット
 
