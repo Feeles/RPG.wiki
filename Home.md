@@ -33,11 +33,6 @@ Feeles（あたらしいHackforPlay）で動くRPGキットの詳しい説明を
 - [[色付きハート]]
 - [[魔道書]]
 
-<<<<<<< HEAD
-- YouTube, Vimeo, SoundCloud or HTML5 video/audio の埋め込み
-  - [feeles.openMedia()](https://github.com/Feeles/RPG/wiki/openMedia)
-  - [[SoundCloudの曲を再生する]]
-=======
 # せっち
 - [[下りかいだん]]
 - [[ワープ]]
@@ -60,7 +55,6 @@ Feeles（あたらしいHackforPlay）で動くRPGキットの詳しい説明を
 - [[お花屋さん]]
 - [[ルーレット]]
 - [[ばくえん]]
->>>>>>> generate-pages
 
 # システム
 - [[プレイヤー２]]
