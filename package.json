@@ -1,0 +1,27 @@
+{
+  "name": "rpg.wiki",
+  "version": "1.0.0",
+  "description": "hackforplay rpg wiki",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "node src/index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Feeles/RPG.wiki.git"
+  },
+  "author": "teramotodaiki",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Feeles/RPG/issues"
+  },
+  "homepage": "https://github.com/Feeles/RPG/wiki",
+  "dependencies": {
+    "js-yaml": "^3.9.1",
+    "node-fetch": "^1.7.1"
+  },
+  "devDependencies": {
+    "babel-eslint": "^7.2.3",
+    "eslint": "^4.4.0"
+  }
+}
