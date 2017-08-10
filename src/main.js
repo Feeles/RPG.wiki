@@ -43,6 +43,7 @@ const indexTemplate = () =>
 Feeles（あたらしいHackforPlay）で動くRPGキットの詳しい説明をするページです。
 
 - [[プログラミングの基本]]
+- [[作品紹介]]
 `;
 
 const lastIndexTemplate = () => `
@@ -65,6 +66,7 @@ const lastIndexTemplate = () => `
 
 # その他
 - このWikiの [[テンプレート]]
+- 他の人の [[作品紹介]] もチェック！
 `;
 
 const pageTemplate = item =>
