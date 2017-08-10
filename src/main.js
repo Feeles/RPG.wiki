@@ -50,10 +50,6 @@ const lastIndexTemplate = () => `
 - [[SoundCloudの曲を再生する]]
 - [YouTube, Vimeo, SoundCloud or HTML5 video/audio の埋め込み](https://github.com/Feeles/RPG/wiki/openMedia)
 
-# マップ関連
-- [マップ](https://github.com/Feeles/RPG/wiki/マップ)
-- [マップチップ](https://github.com/Feeles/RPG/wiki/マップチップ)
-
 # イベント
 - [[止まったとき]]
 - [[歩くとき]]
