@@ -23,7 +23,7 @@ module.exports = async function main() {
 
         // Page
         const page = pageTemplate(item);
-        fs.writeFileSync(pageTitle + '.md', page);
+        fs.writeFileSync(`reference/${pageTitle}.md`, page);
       }
     }
   }
