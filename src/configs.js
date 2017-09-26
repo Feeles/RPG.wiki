@@ -1,11 +1,11 @@
 const configs = {
   baseUrl:
-    'https://raw.githubusercontent.com/hackforplay/make-rpg/master/src/i18n/ja_JP/',
+    'https://raw.githubusercontent.com/hackforplay/make-rpg/master/src/',
   assets: [
-    'feeles/player.asset.yml',
-    'feeles/game.asset.yml',
-    'feeles/action.asset.yml',
-    'feeles/rule.asset.yml'
+    'i18n/ja_JP/feeles/player.asset.yml',
+    'i18n/ja_JP/feeles/game.asset.yml',
+    'i18n/ja_JP/feeles/action.asset.yml',
+    'i18n/ja_JP/feeles/rule.asset.yml'
   ]
 };
 
